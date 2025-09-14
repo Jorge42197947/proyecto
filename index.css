@@ -1,0 +1,191 @@
+*{
+    margin: 0px; /* establece el margen*/
+    padding: 0px; /* establece el espaciado entre el dodigo y el margen*/
+    box-sizing: border-box; /* establece el tamaño de la caja (pagina)*/
+}
+
+/*encabezado*/
+
+header{
+   background-color: cadetblue;
+    margin-top: 5px; /* establece el margen de arriba*/
+    margin-left: 5px; /* establece el margen izquierdo*/
+    margin-right: 5px; /* establece el margen derecho*/
+    margin-bottom: 5px; /* establece el margen de abajo*/
+    padding-bottom: 5px;
+}
+h1{
+    font-size: 50px; /* establece el tamaño del texto*/
+    color: rgb(199, 4, 4); /* establece el color del texto*/
+    font-family:Arial, Helvetica, sans-serif; /* establece el estilo de letra (fuente) del texto*/
+    text-align: center;
+    padding-top: 10px; /* establece el espaciado supeior entre codigos */
+    padding-bottom: 10px;   /* establece el espaciado inferior entre codigos */
+
+}
+nav{
+    margin-left:10px;
+    margin-right:10px;
+    margin-bottom: 10px;
+}
+ul{
+    list-style-type: none; /* establece el tipo de estilo de lista */
+    text-align: center;
+}
+li{
+    display: inline; /* establece el tipo de alineacion del codigo */
+    padding: 10px; /* establece el espaciado entre codigos */
+}
+a{
+    color: black;
+    text-decoration: none; /* establece el estilo de decoracion al texto*/
+    font-size: 25px;
+    cursor: pointer; /* establece el tipo de cursor en el link */
+}
+
+/*cuerpo*/
+
+main{
+    background-color:burlywood;
+    margin-top: 5px; /* establece el margen de arriba*/
+    margin-left: 5px; /* establece el margen izquierdo*/
+    margin-right: 5px; /* establece el margen derecho*/
+    margin-bottom: 5px; /* establece el margen de abajo*/
+    padding-bottom: 5px;
+}
+h2{
+    font-size: 30px; /* establece el tamaño del texto*/
+    color: rgb(100, 8, 8); /* establece el color del texto*/
+    font-family:Arial, Helvetica, sans-serif; /* establece el estilo de letra (fuente) del texto*/
+    text-align: center;
+    padding-top: 10px; /* establece el espaciado supeior entre codigos */
+    padding-bottom: 10px;   /* establece el espaciado inferior entre codigos */
+}
+
+/*productos destacados*/
+
+.general{
+    display: flex; /*establce el tipo de alineacion del box*/
+    flex-wrap: wrap; /*establce el tipo de contedor del box*/
+    justify-content: center; /*establce el tipo de estilo de alineacion del box*/
+}
+
+.b1{
+    border: 2px solid  rgb(100, 8, 8); /* establece el borde del box */
+    border-radius: 20px; /* establece la curva de borde del box */
+    background-color:rgb(114, 133, 82);
+
+    width: 300px; /* establece el tamaño (ancho) del box */
+    margin: 10px;
+    padding: 20px;
+
+    text-align: center;
+}
+
+.b2{
+    border: 2px solid  rgb(100, 8, 8); /* establece el borde del box */
+    border-radius: 20px; /* establece la curva de borde del box */
+    background-color:rgb(114, 133, 82);
+
+    width: 300px; /* establece el tamaño (ancho) del box */
+    margin: 10px;
+    padding: 20px;
+
+    text-align: center;
+}
+
+.b3{
+    border: 2px solid  rgb(100, 8, 8); /* establece el borde del box */
+    border-radius: 20px; /* establece la curva de borde del box */
+    background-color:rgb(114, 133, 82);
+
+    width: 300px; /* establece el tamaño (ancho) del box */
+    margin: 10px;
+    padding: 20px;
+
+    text-align: center;
+}
+
+.b4{
+    border: 2px solid  rgb(100, 8, 8); /* establece el borde del box */
+    border-radius: 20px; /* establece la curva de borde del box */
+    background-color:rgb(114, 133, 82);
+
+    width: 300px; /* establece el tamaño (ancho) del box */
+    margin: 10px;
+    padding: 20px;
+
+    text-align: center;
+}
+
+img{
+    width: 100%; /* establece el tamaño (ancho) del box */
+    height: 90%; /* establece el tamaño (alto) del box */
+}
+
+h3{
+    font-size: 20px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+button{
+    margin-top: 5px;
+    font-size: 20px;
+    background-color: cornflowerblue;
+    border: 0px;
+    font-family:'Courier New', Courier, monospace;
+    cursor: pointer; /* establece tipo de cursor */
+}
+
+/*pie de pagina*/
+
+footer{
+    background-color: darkgray;
+    margin-top: 5px; /* establece el margen de arriba*/
+    margin-left: 5px; /* establece el margen izquierdo*/
+    margin-right: 5px; /* establece el margen derecho*/
+    margin-bottom: 5px; /* establece el margen de abajo*/
+    padding-bottom: 5px;
+}
+
+.titulofooter{
+    font-size: 40px;
+    font-family:'Courier New', Courier, monospace;
+    color: black;
+}
+
+.redes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.r1{
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+}
+.r2{
+    margin: 10px;
+    padding: 20px;
+    width: 350px;
+}
+.r3{
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+}
+
+h5{
+    font-size: 20px;
+    font-family:'Courier New', Courier, monospace;
+    color: black;   
+}
+h6{
+    font-size: 15px;
+    font-family:'Courier New', Courier, monospace;
+    color: black;   
+}
+.telefono{
+    font-size: 20px;
+}
